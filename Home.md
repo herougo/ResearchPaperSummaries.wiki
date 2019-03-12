@@ -21,10 +21,10 @@ Differentiable Learning of Logical Rules for Knowledge Base Reasoning (2017)
 
 Leveraging Knowledge Bases in LSTMs for Improving Machine Reading (2017)
 
-# Computer Vision
+### Computer Vision
 
 
-# Reinforcement Learning
+### Reinforcement Learning
 
 
-# Other
+### Other
