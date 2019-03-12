@@ -12,6 +12,16 @@ Deep Neural Networks with Massive Learned Knowledge (2016)
 - **fuzzy constraints**: 
 - **structured models**: 
 
+Language to Logical Form with Neural Attention (2016)
+
+- QA without without access to target logical forms left as future work
+
+Learning Executable Semantic Parsers for Natural Language Understanding (2016)
+
+- overview of semantic parsing
+
+- briefly mentions learning grammar
+
 Differentiable Learning of Logical Rules for Knowledge Base Reasoning (2017)
 
 - Presents an "end-to-end differentiable method for learning the parameters as well as the structure of logical rules for knowledge base reasoning"
