@@ -36,5 +36,15 @@ Leveraging Knowledge Bases in LSTMs for Improving Machine Reading (2017)
 
 ### Reinforcement Learning
 
+A novel orthogonal nmf-based belief compression for pomdps
+
+- belief sample with |S| = number of states, n = size of sample, l = reduced dimension
+- belief state: pmf over current state
+- F be a |S| × l transformation matrix
+- doesn't look like it's what I'm after, which is determining the state space and transition from a POMDP
+
+Point-based value iteration: An anytime algorithm for POMDPs
+
+- Uses beliefs so probably not what I'm after
 
 ### Other
