@@ -36,6 +36,9 @@ Leveraging Knowledge Bases in LSTMs for Improving Machine Reading (2017)
 
 ### Reinforcement Learning
 
+
+### Discovering State Space of POMDPs
+
 A novel orthogonal nmf-based belief compression for pomdps
 
 - belief sample with |S| = number of states, n = size of sample, l = reduced dimension
@@ -46,5 +49,18 @@ A novel orthogonal nmf-based belief compression for pomdps
 Point-based value iteration: An anytime algorithm for POMDPs
 
 - Uses beliefs so probably not what I'm after
+
+Learning explanatory rules from noisy data
+
+- uses gradient descent to generate and revise code
+- haven't looked at the paper much though
+- seems like a nice read for combining symbolic AI and deep learning
+
+Building Relational World Models for Reinforcement Learning
+
+- inductive logic programming: seems like this is on the right track
+- given the state space, it determines the transition function
+- from what I understand, for each (s, a) pair, it determines positive examples (states s' where a is taken and s is the resulting state) and negative examples and uses this to build heuristics (subsampling for multiple iterations to save computation)
+- rules seem to be pre-programmed
 
 ### Other
