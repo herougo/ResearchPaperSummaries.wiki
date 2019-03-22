@@ -63,4 +63,15 @@ Building Relational World Models for Reinforcement Learning
 - from what I understand, for each (s, a) pair, it determines positive examples (states s' where a is taken and s is the resulting state) and negative examples and uses this to build heuristics (subsampling for multiple iterations to save computation)
 - rules seem to be pre-programmed
 
+### Automated Feature Engineering and Apriori Algorithms
+
+Anchors: High-Precision Model-Agnostic Explanations
+
+- haven't read the whole thing
+- it seems to try to generate features for tabular, text, and other types of data
+
+Faithful and Customizable Explanations of Black Box Models
+
+- uses a priori algorithms
+
 ### Other
