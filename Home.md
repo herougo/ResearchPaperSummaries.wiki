@@ -71,6 +71,6 @@ Anchors: High-Precision Model-Agnostic Explanations
 
 Faithful and Customizable Explanations of Black Box Models
 
-- uses a priori algorithms
+- uses apriori algorithms
 
 ### Other
