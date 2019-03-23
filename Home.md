@@ -19,7 +19,6 @@ Language to Logical Form with Neural Attention (2016)
 Learning Executable Semantic Parsers for Natural Language Understanding (2016)
 
 - overview of semantic parsing
-
 - briefly mentions learning grammar
 
 Differentiable Learning of Logical Rules for Knowledge Base Reasoning (2017)
