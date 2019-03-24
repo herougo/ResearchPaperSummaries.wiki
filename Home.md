@@ -74,3 +74,8 @@ Faithful and Customizable Explanations of Black Box Models
 - uses apriori algorithms
 
 ### Other
+
+Model Based Reinforcement Learning for Atari (2019)
+
+- learns Atari in 400K frames (2h)
+- seems to train a "world model" which takes 4 frames and predicts the future frame
