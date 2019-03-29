@@ -106,3 +106,14 @@ Model Based Reinforcement Learning for Atari (2019)
 
 - learns Atari in 400K frames (2h)
 - seems to train a "world model" which takes 4 frames and predicts the future frame
+
+## To Read
+
+Distilling Task Knowledge from How-To Communities
+Can We Derive General World Knowledge from Texts?
+WebChild 2.0: Fine-Grained Commonsense Knowledge Distillation
+Reporting Bias and Knowledge Acquisition
+Schema Networks: Zero-shot Transfer with a Generative Causal Model of Intuitive Physics
+Learning like humans with Deep Symbolic Networks
+Composable Planning with Attributes
+Object-Oriented Deep Learning
