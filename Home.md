@@ -38,6 +38,11 @@ ConceptNet 5.5: An Open Multilingual Graph of General Knowledge
 - generated from NLP extraction stuff
 - can it generalize its information?
 
+WebChild 2.0: Fine-Grained Commonsense Knowledge Distillation
+
+- seems to be generated from information retrieval and NLP techniques (non-deep learning I think)
+- some cited techniques address certain problems: word ambiguity, etc
+
 ### Computer Vision
 
 Learning to Segment Everything (2018)
