@@ -122,3 +122,4 @@ Model Based Reinforcement Learning for Atari (2019)
 - Learning like humans with Deep Symbolic Networks
 - Composable Planning with Attributes
 - Object-Oriented Deep Learning
+- Commonsense in parts: Mining part-whole relations from the web and image tags
