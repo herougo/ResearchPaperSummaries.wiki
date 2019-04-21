@@ -64,7 +64,7 @@ The More You Know: Using Knowledge Graphs for Image Classification (2016)
 
 - uses KB and graph NN to improve image classification
 
-# Inverse Constructive Solid Geometry
+### Inverse Constructive Solid Geometry
 
 (from a 3D mesh, construct a parse tree of shapes and operations to form a CSG which reproduces the input)
 
