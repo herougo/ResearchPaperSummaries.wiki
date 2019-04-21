@@ -64,6 +64,22 @@ The More You Know: Using Knowledge Graphs for Image Classification (2016)
 
 - uses KB and graph NN to improve image classification
 
+# Inverse Constructive Solid Geometry
+
+(from a 3D mesh, construct a parse tree of shapes and operations to form a CSG which reproduces the input)
+
+InverseCSG: Automatic Conversion Of 3D Models To CSG Trees (2018)
+
+- One of the first papers I found on the topic. Very cool!
+- Can also restrict the number of primitives it can use
+- It seems to mainly work with 3D rendered meshes.
+- What happens when you try it on real images?
+
+CSGNet: Neural Shape Parser for Constructive Solid Geometry (2017)
+
+- neural approach which is faster and better wrt shape detection
+- uses supervised learning and RL
+- I don't think it can use more complicated curves than circles/spheres
 
 ### Reinforcement Learning
 
