@@ -126,12 +126,20 @@ Faithful and Customizable Explanations of Black Box Models
 
 - uses apriori algorithms
 
-### NN and Symbolics AI
+### NN and Symbolic AI
 
 Schema Networks: Zero-shot Transfer with a Generative Causal Model of Intuitive Physics
 
 - trains Atari breakout faster
 - uses representation of the image using entities and attributes
+  - each image is represented as a list of entities with attributes
+  - each attribute set is the same across entities
+  - grounded schema: binary variable assoc with particular entity-attribute at the next timestep
+    - precondition: what is required to make the schema 1 (comes from current or previous timesteps)
+  - ungrounded schema: grounded schema, but without exact timesteps and entities being specified (template)
+    - e.g. ungrounded schema could be instantiated with entity x=1 and entity y=2 at time t=3
+  - Schema network: factor graph containing all grounded instantiations of a set of ungrounded schemas over some window of time
+  - factor graph: ??
 
 ### Other
 
