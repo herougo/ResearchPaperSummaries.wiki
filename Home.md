@@ -43,6 +43,11 @@ WebChild 2.0: Fine-Grained Commonsense Knowledge Distillation
 - seems to be generated from information retrieval and NLP techniques (non-deep learning I think)
 - some cited techniques address certain problems: word ambiguity, etc
 
+Commonsense in parts: Mining part-whole relations from the web and image tags
+
+- uses images, tags, and relations collected from text
+- mines the isVisibleComponentOf (e.g. nose vs kidney for a human) and cardinality relationships from images
+
 ### Computer Vision
 
 Learning to Segment Everything (2018)
@@ -121,6 +126,13 @@ Faithful and Customizable Explanations of Black Box Models
 
 - uses apriori algorithms
 
+### NN and Symbolics AI
+
+Schema Networks: Zero-shot Transfer with a Generative Causal Model of Intuitive Physics
+
+- trains Atari breakout faster
+- uses representation of the image using entities and attributes
+
 ### Other
 
 Model Based Reinforcement Learning for Atari (2019)
@@ -134,8 +146,6 @@ Model Based Reinforcement Learning for Atari (2019)
 - Can We Derive General World Knowledge from Texts?
 - WebChild 2.0: Fine-Grained Commonsense Knowledge Distillation
 - Reporting Bias and Knowledge Acquisition
-- Schema Networks: Zero-shot Transfer with a Generative Causal Model of Intuitive Physics
 - Learning like humans with Deep Symbolic Networks
 - Composable Planning with Attributes
 - Object-Oriented Deep Learning
-- Commonsense in parts: Mining part-whole relations from the web and image tags
