@@ -88,14 +88,14 @@ CSGNet: Neural Shape Parser for Constructive Solid Geometry (2017)
 
 ### Inverse Computer Graphics
 
-
-
-### Reinforcement Learning
-
 Picture: A Probabilistic Programming Language for Scene Perception
 
 - I don't understand much
 - seems to have a language, which is used to render 3D models, and a system (e.g. NN) which maps images to 3D models or something
+
+
+### Reinforcement Learning
+
 
 
 ### Discovering State Space of POMDPs
