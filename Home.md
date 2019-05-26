@@ -48,6 +48,12 @@ Commonsense in parts: Mining part-whole relations from the web and image tags
 - uses images, tags, and relations collected from text
 - mines the isVisibleComponentOf (e.g. nose vs kidney for a human) and cardinality relationships from images
 
+Distilling Task Knowledge from How-To Communities
+
+- uses Open IE, then some kind of clustering to assemble frames
+- I skipped the Youtube Search use case section
+- Next Step: Open IE or Ollie (Open information extraction: The second generation)
+
 ### Computer Vision
 
 Learning to Segment Everything (2018)
@@ -159,9 +165,8 @@ Model Based Reinforcement Learning for Atari (2019)
 
 ## To Read
 
-- Distilling Task Knowledge from How-To Communities
 - Can We Derive General World Knowledge from Texts?
-- WebChild 2.0: Fine-Grained Commonsense Knowledge Distillation
+- Open information extraction: The second generation
 - Reporting Bias and Knowledge Acquisition
 - Learning like humans with Deep Symbolic Networks
 - Composable Planning with Attributes
