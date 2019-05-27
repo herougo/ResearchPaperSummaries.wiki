@@ -163,6 +163,7 @@ Composable Planning with Attributes
   - Compute transition table c(p1, p2) which records probability of policy getting from attributes p1 to attributes p2j in a small number of steps
   - Compute optimal policy by Considering pi's as nodes in a graph with transition table probabilities as edge weights, then using Dijkstra's algorithm
 - Uses this on block stacking, Starcraft, and grid world
+- Skimmed over results
 - Paper does not focus on discovering these
   - but references work that might be able to?
 
