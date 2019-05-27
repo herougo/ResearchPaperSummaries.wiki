@@ -156,6 +156,16 @@ Schema Networks: Zero-shot Transfer with a Generative Causal Model of Intuitive 
   - Schema network: factor graph containing all grounded instantiations of a set of ungrounded schemas over some window of time
   - factor graph: ??
 
+Composable Planning with Attributes
+
+- Main Idea
+  - Takes state and augments with human-defined attributes
+  - Compute transition table c(p1, p2) which records probability of policy getting from attributes p1 to attributes p2j in a small number of steps
+  - Compute optimal policy by Considering pi's as nodes in a graph with transition table probabilities as edge weights, then using Dijkstra's algorithm
+- Uses this on block stacking, Starcraft, and grid world
+- Paper does not focus on discovering these
+  - but references work that might be able to?
+
 ### Other
 
 Model Based Reinforcement Learning for Atari (2019)
@@ -169,5 +179,5 @@ Model Based Reinforcement Learning for Atari (2019)
 - Open information extraction: The second generation
 - Reporting Bias and Knowledge Acquisition
 - Learning like humans with Deep Symbolic Networks
-- Composable Planning with Attributes
+- 
 - Object-Oriented Deep Learning
