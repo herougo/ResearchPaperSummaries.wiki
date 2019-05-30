@@ -32,6 +32,9 @@ Leveraging Knowledge Bases in LSTMs for Improving Machine Reading (2017)
 
 ### NLP KB Building
 
+- question: system which can take extracted rules and build full formulations to define concepts (e.g. hasHead(x) = (isHuman(x) or ...))
+- question: full understanding of a knowledge extraction system
+
 ConceptNet 5.5: An Open Multilingual Graph of General Knowledge
 
 - seems to have the kinds of relation data that you want
@@ -60,7 +63,7 @@ Reporting Bias and Knowledge Acquisition
 - **reporting bias**: discrepancy between commonality of information in text vs reality
   - one aspect is that the more times you see something does not necessarily mean its true (e.g. reading the Earth revolves around the sun and vice versa)
   - events: e.g. "murder" may occur more often in text than "inhale"
-  - outcomes: e.g. motorcycle crashes happen less often in text, but they are more likely over miles travelled
+  - outcomes: e.g. motorcycle crashes happen less often in text, but they are more likely over miles traveled
   - properties: text talks about people having eyes more than spleen
 - being maximally informative in communication results in:
   - **conversational maxim of quantity**: communication should be as informative as necessary but no more, leaving unstated information that can be expected to be known or can be inferred from what is said using commonsense knowledge.
@@ -126,6 +129,10 @@ CSGNet: Neural Shape Parser for Constructive Solid Geometry (2017)
 - neural approach which is faster and better wrt shape detection
 - uses supervised learning and RL
 - I don't think it can use more complicated curves than circles/spheres
+
+### Logic
+
+- question: how to make common sense inferences in an efficient manner (e.g. given that x is human, we should probably focus on how he has a job as opposed to having skin cells)
 
 ### Inverse Computer Graphics
 
