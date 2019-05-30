@@ -54,6 +54,15 @@ Distilling Task Knowledge from How-To Communities
 - I skipped the Youtube Search use case section
 - Next Step: Open IE or Ollie (Open information extraction: The second generation)
 
+Reporting Bias and Knowledge Acquisition
+
+- good paper
+- **reporting bias**: discrepancy between commonality of information in text vs reality
+  - events: e.g. "murder" may occur more often in text than "inhale"
+  - outcomes: motorcycle crashes happen less often in text, but they are more likely over miles travelled
+  - 
+  
+
 ### Computer Vision
 
 Learning to Segment Everything (2018)
@@ -167,6 +176,22 @@ Composable Planning with Attributes
 - Paper does not focus on discovering these
   - but references work that might be able to?
 
+Object-Oriented Deep Learning
+
+- have OO layers (section 3 explains them well)
+  - input to layer is a list objects with their "signatures" and their properties
+    - **signatures**: learned vector that identifies the object and is invariant to the properties
+    - properties: useful features (e.g. position, scale rotation, prob of being an object, pointers to parts, mass, velocity, etc)
+- not 100% sure how image pixels are first interpreted
+- experiment with CIFAR-10
+  - results: generalizes better than ResNet wrt rotation
+
+Learning like humans with Deep Symbolic Networks
+
+- mainly conceptual
+- didn't really understand the unsupervised learning algorithm the first time through (or what singularities are)
+- only experiment is with MNIST
+
 ### Other
 
 Model Based Reinforcement Learning for Atari (2019)
@@ -178,7 +203,3 @@ Model Based Reinforcement Learning for Atari (2019)
 
 - Can We Derive General World Knowledge from Texts?
 - Open information extraction: The second generation
-- Reporting Bias and Knowledge Acquisition
-- Learning like humans with Deep Symbolic Networks
-- 
-- Object-Oriented Deep Learning
