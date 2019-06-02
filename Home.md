@@ -234,6 +234,6 @@ Model Based Reinforcement Learning for Atari (2019)
 
 ## To Read
 
-- Can We Derive General World Knowledge from Texts?
-- Open information extraction: The second generation
-- 
+- Amie: association rule mining under incomplete evidence in ontological knowledge bases
+- Embedding entities and relations for learning and inference
+in knowledge bases
