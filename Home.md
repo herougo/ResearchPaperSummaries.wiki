@@ -232,8 +232,17 @@ Model Based Reinforcement Learning for Atari (2019)
 - learns Atari in 400K frames (2h)
 - seems to train a "world model" which takes 4 frames and predicts the future frame
 
+## Unsorted
+
+Meta-Sim: Learning to Generate Synthetic Datasets
+
+- https://arxiv.org/abs/1904.11621
+- seems to address generating data in the same distribution as real data and possibly generating data which improve downstream tasks
+- good diagram: https://nv-tlabs.github.io/meta-sim/
+
 ## To Read
 
 - Amie: association rule mining under incomplete evidence in ontological knowledge bases
 - Embedding entities and relations for learning and inference
 in knowledge bases
+
