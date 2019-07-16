@@ -240,6 +240,10 @@ Meta-Sim: Learning to Generate Synthetic Datasets
 - seems to address generating data in the same distribution as real data and possibly generating data which improve downstream tasks
 - good diagram: https://nv-tlabs.github.io/meta-sim/
 
+Automatic Rigging and Animation of 3D Characters (2007)
+
+- cool!!
+
 ## To Read
 
 - Amie: association rule mining under incomplete evidence in ontological knowledge bases
