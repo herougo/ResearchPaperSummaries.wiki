@@ -172,6 +172,24 @@ Building Relational World Models for Reinforcement Learning
 - from what I understand, for each (s, a) pair, it determines positive examples (states s' where a is taken and s is the resulting state) and negative examples and uses this to build heuristics (subsampling for multiple iterations to save computation)
 - rules seem to be pre-programmed
 
+Learning Rules of Simplified Boardgames by Observing (2012)
+
+- uses "simplified boardgames" problem
+- consider chess, and each move is represented as e.g. (0, 1, e), (0, 1, e), (0, 1, p) for moving 2 squares and capturing a piece
+- represents each piece in a chess board with a DFA
+  - DFA language should be the moves which are legal (it seems like the system has access to the board state as a graph when generating legal moves)
+- seems very restricted
+  - seems restricted using chess
+  - the move formulation significantly helps DFA compatibility
+  - does not determine board state, termination conditions, or learn that you can't jump over a piece
+  - "castling, en-passant, and two-step pawn moves are not allowed"
+
+Regular Language Inference for Learning Rules of Simplified Boardgames
+
+- uses "simplified boardgames" problem
+- (I only skimmed it)
+- seems to be similar to "Learning Rules of Simplified Boardgames by Observing," but with a model which is much faster as well as being less likely to end up with an error-prone DFA.
+
 ### Automated Feature Engineering and Association Rule Learning Algorithms
 
 Anchors: High-Precision Model-Agnostic Explanations
