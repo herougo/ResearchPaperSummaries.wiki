@@ -1,5 +1,13 @@
 [https://github.com/herougo/ResearchPaperSummaries/wiki/NLP](https://github.com/herougo/ResearchPaperSummaries/wiki/NLP)
 [https://github.com/herougo/ResearchPaperSummaries/wiki/NLP-KB-Building](https://github.com/herougo/ResearchPaperSummaries/wiki/NLP-KB-Building)
+[https://github.com/herougo/ResearchPaperSummaries/wiki/Computer-Vision](https://github.com/herougo/ResearchPaperSummaries/wiki/Computer-Vision)
+[https://github.com/herougo/ResearchPaperSummaries/wiki/Logic](https://github.com/herougo/ResearchPaperSummaries/wiki/Logic)
+[https://github.com/herougo/ResearchPaperSummaries/wiki/Inverse-Computer-Graphics](https://github.com/herougo/ResearchPaperSummaries/wiki/Inverse-Computer-Graphics)
+[https://github.com/herougo/ResearchPaperSummaries/wiki/Discovering-State-Space-of-POMDPs](https://github.com/herougo/ResearchPaperSummaries/wiki/Discovering-State-Space-of-POMDPs)
+[https://github.com/herougo/ResearchPaperSummaries/wiki/Automated-Feature-Engineering-and-Association-Rule-Learning-Algorithms](https://github.com/herougo/ResearchPaperSummaries/wiki/Automated-Feature-Engineering-and-Association-Rule-Learning-Algorithms)
+[https://github.com/herougo/ResearchPaperSummaries/wiki/NN-and-Symbolic-AI](https://github.com/herougo/ResearchPaperSummaries/wiki/NN-and-Symbolic-AI)
+[https://github.com/herougo/ResearchPaperSummaries/wiki/Automatic-Code-Manipulation](https://github.com/herougo/ResearchPaperSummaries/wiki/Automatic-Code-Manipulation)
+[https://github.com/herougo/ResearchPaperSummaries/wiki/Unsorted](https://github.com/herougo/ResearchPaperSummaries/wiki/Unsorted)
 
 ### NLP
 
