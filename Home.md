@@ -190,6 +190,39 @@ Regular Language Inference for Learning Rules of Simplified Boardgames
 - (I only skimmed it)
 - seems to be similar to "Learning Rules of Simplified Boardgames by Observing," but with a model which is much faster as well as being less likely to end up with an error-prone DFA.
 
+Acquiring planning domain models using LOCM (2009)
+
+- fairly popular paper on discovering rules
+- makes assumptions about the world, and has an algorithm naturally following those assumptions
+- universe of objects can be partitioned into sorts
+- **sort**: "a collection of objects acted on similarly" (ie sort of wrenches w1, w2, w3)
+  - you can think of it as a python variable type
+- variable legend
+  - actions A_i(O_{i,1}, ... O_{i,m[i]}
+- Assumption 1: Structure of the Universe
+  - each object of each sort occupies a state
+  - objects of the same sort behave in the same way when acted on by actions
+    - action is only associated with 1 state, meaning what?
+  - objects of the **same sort** have the **same state space**
+- ASSUMPTION 2: Consistency of Action Format
+  - actions have a consistent parameter format (ie corresponding parameters are from the same sort)
+- Assumptioon 3: States of a Sort
+  - action A_i maps kth parameter object from state start(A_i.k) to end(A_i.k)
+- ASSUMPTION 4: Continuity of Object Transitions
+  - in a log, consecutive uses of object O must have the end state match the next start state
+- ASSUMPTION 5: Transitions are 1-1
+  - If actions match, then so does the start and end state mapping
+- To handle things like chess turns, we introduce the zero object as an implicit parameter to every action
+- step 3 induces variable parameterized states (ie put wrench in nth box)
+  - Wait, how exactly does this work?
+- results (learns representations for each)
+  - tyre-world
+  - freecell (action traces collected by humans)
+    - needs to introduce 3 static predicates for solitaire program to recognize how the stacking works
+      - just the predicate name and the action it is useful for predicting
+- **process mining**: technique in business which tries to explain events or logs (sometimes concurrent logs)
+- In all, pretty cool! It was nice seeing such a logical way to break down the problem. Though I'd like to see more complicated baseline problems.
+
 ### Automated Feature Engineering and Association Rule Learning Algorithms
 
 Anchors: High-Precision Model-Agnostic Explanations
