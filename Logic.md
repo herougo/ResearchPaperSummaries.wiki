@@ -1,0 +1,1 @@
+- question: how to make common sense inferences in an efficient manner (e.g. given that x is human, we should probably focus on how he has a job as opposed to having skin cells)
