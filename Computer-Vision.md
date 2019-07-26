@@ -1,21 +1,18 @@
-Picture: A Probabilistic Programming Language for Scene Perception
+Learning to Segment Everything (2018)
 
-- I don't understand much
-- seems to have a language, which is used to render 3D models, and a system (e.g. NN) which maps images to 3D models or something
+- Facebook paper on semi-supervised instance segmentation (generalizes to new objects)
 
-### Inverse Constructive Solid Geometry
+Large-Scale Visual Relationship Understanding (2018)
 
-(from a 3D mesh, construct a parse tree of shapes and operations to form a CSG which reproduces the input)
+- Facebook paper with visual relationship extraction with 80,000 entities (unprecedented scale)
 
-InverseCSG: Automatic Conversion Of 3D Models To CSG Trees (2018)
+FVQA: Fact-based Visual Question Answering (2016)
 
-- One of the first papers I found on the topic. Very cool!
-- Can also restrict the number of primitives it can use
-- It seems to mainly work with 3D rendered meshes.
-- What happens when you try it on real images?
+- [http://www.cs.toronto.edu/~fidler/slides/2017/CSC2539/vicol_knowledgebasevision.pdf](http://www.cs.toronto.edu/~fidler/slides/2017/CSC2539/vicol_knowledgebasevision.pdf)
+- learns a mapping from questions to KB queries
+- By classifying questions into categories, and extracting parts
+- Uses 3 KBs: DBpedia, ConceptNet, WebChild
 
-CSGNet: Neural Shape Parser for Constructive Solid Geometry (2017)
+The More You Know: Using Knowledge Graphs for Image Classification (2016)
 
-- neural approach which is faster and better wrt shape detection
-- uses supervised learning and RL
-- I don't think it can use more complicated curves than circles/spheres
+- uses KB and graph NN to improve image classification
