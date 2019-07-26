@@ -1,3 +1,6 @@
+[https://github.com/herougo/ResearchPaperSummaries/wiki/NLP](https://github.com/herougo/ResearchPaperSummaries/wiki/NLP)
+[https://github.com/herougo/ResearchPaperSummaries/wiki/NLP-KB-Building](https://github.com/herougo/ResearchPaperSummaries/wiki/NLP-KB-Building)
+
 ### NLP
 
 Harnessing Deep Neural Networks with Logic Rules (2016)
